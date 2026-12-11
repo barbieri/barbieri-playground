@@ -9,7 +9,9 @@ subproject's build and test commands; there is no repository-wide QA command.
 For nontrivial implementation work, load `.agents/skills/poteto-mode/SKILL.md`
 before work and run `.agents/skills/thermos/SKILL.md` before handoff. Use
 `.agents/skills/code-review/SKILL.md` for a branch review when an originating
-request or spec is available. Its issue-tracker setup lives in
+request or spec is available. For `profusion/projects` catalog README pull
+requests, load `.agents/skills/project-catalog-readme-review/SKILL.md` (see
+`docs/agents/project-catalog-review.md`). Its issue-tracker setup lives in
 `.agents/skills/setup-matt-pocock-skills/SKILL.md` and `docs/agents/`.
 
 For Codex, use native subagents for upstream `Task` roles. In Thermos, give
