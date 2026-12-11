@@ -78,7 +78,7 @@ When automating review on docs PRs:
 
 1. Detect catalog docs PRs (path `**/README.md` under a project folder, or `docs(` commit prefix).
 2. Load this skill; set fixed point to PR base branch.
-3. Post two sections to GitHub matching steps 5–5 (Compliance / Showcase).
+3. Post two sections to GitHub matching step 5 (Compliance / Showcase).
 4. Do not treat Compliance pass as merge-ready until Showcase has zero blocking items.
 
 Details for maintainers: `docs/agents/project-catalog-review.md`.

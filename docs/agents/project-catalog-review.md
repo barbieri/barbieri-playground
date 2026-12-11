@@ -13,6 +13,9 @@ A PR that passes markdownlint and Compliance can still fail Showcase. Merge poli
 
 ## Bot changes (proposal)
 
+Grok Bot (`profusion/projects`, `BOT_AUTOMATIONS.md` §2B): step-by-step handoff in
+[`grok-bot-project-catalog-handoff.md`](grok-bot-project-catalog-handoff.md).
+
 1. **Route by surface** — infer backend vs mobile from frontmatter and path; attach the matching rubric file to the Showcase sub-agent.
 2. **Replace generic doc review** — do not use only `technical-writing` for catalog READMEs; always run the two-axis skill.
 3. **Output shape** — GitHub comment with `## Compliance` and `## Showcase`, blocking counts, and explicit callouts for:
@@ -21,6 +24,7 @@ A PR that passes markdownlint and Compliance can still fail Showcase. Merge poli
    - feature bullets without mechanism/evidence;
    - Challenges that match `challenge-antipatterns.md`.
 4. **Evidence requests** — Showcase blockers should name missing quantities (traffic, p99, data volume, cache impact, deploy model) rather than accepting capability names alone.
+5. **Merge signal** — Showcase blocking items gate the bot's "ready for human catalog review" message the same way Compliance blockers do.
 
 ## Human rationale (summary)
 
